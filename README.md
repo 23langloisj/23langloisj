@@ -15,7 +15,7 @@
 
 *Fun fact:*
 <!--DRAGON-->
-🐉 It's been **580 days** since I last killed the Ender Dragon.
+🐉 It's been **581 days** since I last killed the Ender Dragon.
 
 ---
 
